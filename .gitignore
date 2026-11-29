@@ -1,0 +1,12 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+dataset/
+
+hasil/model_*.pkl
+hasil/confusion_matrix.csv
+hasil/prediksi_*.csv
+
